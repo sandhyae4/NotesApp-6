@@ -1,0 +1,110 @@
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    font-family:Arial, sans-serif;
+}
+
+/* Main Box */
+.app-box{
+    width:800px;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.3);
+    text-align:center;
+}
+
+h1{
+    margin-bottom:20px;
+    color:#333;
+}
+
+/* Editor */
+.editor{
+    margin-bottom:20px;
+}
+
+.toolbar{
+    margin-bottom:10px;
+}
+
+.toolbar button{
+    padding:8px 12px;
+    margin:5px;
+    border:none;
+    border-radius:6px;
+    background:#4CAF50;
+    color:white;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.toolbar button:hover{
+    background:#45a049;
+}
+
+.save-btn{
+    background:#2196F3;
+}
+
+.save-btn:hover{
+    background:#1976D2;
+}
+
+.note-input{
+    min-height:120px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    padding:10px;
+    text-align:left;
+    outline:none;
+}
+
+/* Notes */
+#notesContainer{
+    margin-top:15px;
+    max-height:250px;
+    overflow-y:auto;
+}
+
+.note-card{
+    background:#f5f5f5;
+    padding:15px;
+    margin:10px 0;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    position:relative;
+    text-align:left;
+    transition:0.3s;
+}
+
+.note-card:hover{
+    transform:scale(1.02);
+}
+
+.note-actions{
+    position:absolute;
+    top:8px;
+    right:8px;
+}
+
+.note-actions button{
+    border:none;
+    padding:5px 8px;
+    margin-left:5px;
+    border-radius:5px;
+    cursor:pointer;
+    color:white;
+}
+
+.edit-btn{
+    background:orange;
+}
+
+.delete-btn{
+    background:red;
+}

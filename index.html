@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Rich Notes App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-box">
+
+    <h1>📝 My Notes App</h1>
+
+    <div class="editor">
+        <div class="toolbar">
+            <button onclick="format('bold')"><b>B</b></button>
+            <button onclick="format('italic')"><i>I</i></button>
+            <button onclick="format('underline')"><u>U</u></button>
+            <input type="color" onchange="setColor(this.value)">
+            <button class="save-btn" onclick="addNote()">Save Note</button>
+        </div>
+
+        <div id="noteInput" contenteditable="true" class="note-input"></div>
+    </div>
+
+    <h2>Saved Notes</h2>
+    <div id="notesContainer"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
